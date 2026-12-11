@@ -28,7 +28,6 @@
   .page-title {
     font-size: var(--fs-xl);
     font-weight: var(--fw-bold);
-    line-height: var(--lh-tight);
     margin: var(--sp-2) 0 var(--sp-4);
   }
 
@@ -36,15 +35,12 @@
   h2,
   .section-title {
     font-size: var(--fs-lg);
-    font-weight: var(--fw-semibold);
-    line-height: var(--lh-tight);
-    margin: var(--sp-5) 0 var(--sp-3);
+    font-weight: var(--fw-bold);
+    margin: var(--sp-4) 0;
   }
 
   h3 {
-    font-size: var(--fs-md);
-    font-weight: var(--fw-semibold);
-    margin: var(--sp-4) 0 var(--sp-2);
+    font-weight: var(--fw-bold);
   }
 
   a {
@@ -87,10 +83,7 @@
 
   /* ── Botones ─────────────────────────────────────────────────────────────────────── */
   .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: var(--sp-2);
+    display: inline-block;
     min-height: var(--tap);
     min-width: var(--tap);
     padding: var(--sp-3) var(--sp-5);
@@ -117,7 +110,11 @@
     border-color: var(--color-bg);
   }
 
+  /* Solo el de icono centra su contenido con flex: el resto se comporta como un botón normal. */
   .btn--icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
     padding: 0;
   }
 
@@ -194,8 +191,6 @@
     gap: var(--sp-2);
     align-items: center;
     min-height: var(--tap);
-    margin: 0;
-    font-weight: var(--fw-regular);
     cursor: pointer;
   }
 
@@ -241,7 +236,6 @@
     background: var(--color-surface);
     color: var(--color-muted);
     font-size: var(--fs-sm);
-    line-height: var(--lh-tight);
     white-space: nowrap;
   }
 
@@ -416,7 +410,6 @@
     padding: var(--sp-4) var(--sp-4) calc(var(--sp-4) + env(safe-area-inset-bottom));
     border-radius: var(--radius) var(--radius) 0 0;
     background: var(--color-bg);
-    box-shadow: var(--shadow-raised);
   }
 
   .sheet > h2:first-child {
@@ -451,7 +444,6 @@
     position: sticky;
     bottom: 0;
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
     gap: var(--sp-2);
     margin: 0 calc(-1 * var(--sp-4));
@@ -527,7 +519,6 @@
     border-radius: var(--radius);
     background: var(--color-text);
     color: var(--color-bg);
-    box-shadow: var(--shadow-raised);
   }
 
   .toast .btn {
