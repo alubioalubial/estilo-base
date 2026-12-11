@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
-import { cx } from './cx';
+import { cx } from './cx.js';
 
 type Common = Omit<ButtonHTMLAttributes<HTMLButtonElement>, 'children'>;
 

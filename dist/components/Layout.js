@@ -1,5 +1,5 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
-import { cx } from './cx';
+import { cx } from './cx.js';
 /** Sección con título y nombre accesible (`.card` con `h2`). */
 export function Section({ id, title, children, className }) {
     return (_jsxs("section", { className: cx('card', className), "aria-labelledby": id, children: [_jsx("h2", { id: id, children: title }), children] }));

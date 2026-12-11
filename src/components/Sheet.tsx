@@ -1,6 +1,6 @@
 import { useEffect, useId, useLayoutEffect, useRef, type ReactNode, type RefObject } from 'react';
-import { cx } from './cx';
-import { useSheetFocus } from './useSheetFocus';
+import { cx } from './cx.js';
+import { useSheetFocus } from './useSheetFocus.js';
 
 export interface SheetProps {
   open: boolean;

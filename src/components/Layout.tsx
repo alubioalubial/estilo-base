@@ -1,5 +1,5 @@
 import type { HTMLAttributes, LiHTMLAttributes, ReactNode } from 'react';
-import { cx } from './cx';
+import { cx } from './cx.js';
 
 /** Sección con título y nombre accesible (`.card` con `h2`). */
 export function Section({ id, title, children, className }: { id: string; title: ReactNode; children: ReactNode; className?: string }) {

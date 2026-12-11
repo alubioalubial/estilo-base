@@ -1,6 +1,6 @@
 {
   "name": "estilo-base",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Fichas de diseño y estilos base en CSS (capa 1) y componentes de React opcionales (capa 2).",
   "license": "MIT",
   "type": "module",

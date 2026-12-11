@@ -1,6 +1,6 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import { cloneElement, isValidElement, useId } from 'react';
-import { cx } from './cx';
+import { cx } from './cx.js';
 /** Campo con su etiqueta, su ayuda y su error enlazados al control (`.field`). */
 export function Field({ label, children, help, error, className }) {
     const auto = useId();

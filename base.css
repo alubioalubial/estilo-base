@@ -359,6 +359,10 @@
     margin: 0;
   }
 
+  .filter-bar > .check-row {
+    margin: 0;
+  }
+
   /* ── Página ──────────────────────────────────────────────────────────────────────── */
   .topbar {
     position: sticky;
@@ -456,8 +460,10 @@
     margin-top: auto;
   }
 
+  /* Si no caben junto a las secundarias, «Cancelar» y el principal saltan de línea. */
   .sheet__actions-end {
     display: flex;
+    flex-wrap: wrap;
     gap: var(--sp-2);
     margin-left: auto;
   }

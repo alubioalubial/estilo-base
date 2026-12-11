@@ -1,5 +1,5 @@
 import { jsx as _jsx } from "react/jsx-runtime";
-import { cx } from './cx';
+import { cx } from './cx.js';
 /** Chip que se activa y desactiva (`aria-pressed`). */
 export function Chip({ pressed, className, type = 'button', ...rest }) {
     return _jsx("button", { type: type, className: cx('chip', className), "aria-pressed": pressed, ...rest });

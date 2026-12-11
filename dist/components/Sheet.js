@@ -1,7 +1,7 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 import { useEffect, useId, useLayoutEffect, useRef } from 'react';
-import { cx } from './cx';
-import { useSheetFocus } from './useSheetFocus';
+import { cx } from './cx.js';
+import { useSheetFocus } from './useSheetFocus.js';
 const FOCUSABLE = 'input, select, textarea, button, [href], [tabindex]:not([tabindex="-1"])';
 /**
  * Ficha o diálogo modal: foco en el primer control al abrir, Escape cierra, tocar el velo cierra y,

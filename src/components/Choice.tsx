@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from 'react';
-import { cx } from './cx';
+import { cx } from './cx.js';
 
 /** Chip que se activa y desactiva (`aria-pressed`). */
 export function Chip({

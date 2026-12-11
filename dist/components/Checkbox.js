@@ -1,5 +1,5 @@
 import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
-import { cx } from './cx';
+import { cx } from './cx.js';
 /** Casilla con su etiqueta; toda la fila es el objetivo táctil (`.check-row`). */
 export function Checkbox({ label, checked, onChange, className, ...rest }) {
     return (_jsxs("label", { className: cx('check-row', className), children: [_jsx("input", { type: "checkbox", checked: checked, onChange: (e) => onChange(e.target.checked), ...rest }), _jsx("span", { children: label })] }));

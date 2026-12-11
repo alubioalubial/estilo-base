@@ -1,5 +1,5 @@
 import { jsx as _jsx } from "react/jsx-runtime";
-import { cx } from './cx';
+import { cx } from './cx.js';
 /** Botón con el marcado de `.btn`. `type="button"` por defecto (nunca envía un formulario sin querer). */
 export function Button({ variant = 'default', label, className, type = 'button', children, ...rest }) {
     return (_jsx("button", { type: type, className: cx('btn', variant !== 'default' && `btn--${variant}`, className), "aria-label": variant === 'icon' ? label : rest['aria-label'], title: variant === 'icon' ? (rest.title ?? label) : rest.title, ...rest, children: children }));

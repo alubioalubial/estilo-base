@@ -14,7 +14,7 @@ Sin dependencias en ejecución; `react` ≥ 19 solo si se usa la capa 2.
 Por etiqueta de git (sin registro ni credenciales):
 
 ```sh
-npm install git+https://github.com/alubioalubial/estilo-base.git#v0.1.1
+npm install git+https://github.com/alubioalubial/estilo-base.git#v0.1.2
 ```
 
 ```css
