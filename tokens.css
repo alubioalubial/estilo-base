@@ -1,0 +1,107 @@
+/*
+ * estilo-base · capa 1 · fichas de diseño.
+ *
+ * Cada ficha se nombra por su papel, nunca por su valor. Una app cambia su marca sustituyendo solo
+ * las fichas de la sección «Marca» en su propio `:root` (fuera de capa, así que siempre gana):
+ *
+ *   :root { --color-primary: #2f6f4f; --font-family: system-ui, sans-serif; }
+ *
+ * Los contrastes anotados son WCAG 2.1 y se comprueban en tests/tokens.test.ts.
+ */
+@layer ui.tokens, ui.base;
+
+@layer ui.tokens {
+  :root {
+    /* ── Marca (lo que cambia cada app) ─────────────────────────────────────────────── */
+    --color-primary: #2f5f8a; /* azul pizarra: botones, enlaces y barra; 6,7:1 sobre blanco */
+    --color-primary-contrast: #ffffff; /* texto sobre la marca; 6,7:1 */
+    --color-focus: #1a73e8; /* anillo de foco; 4,5:1 sobre blanco */
+    --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+    /* ── Texto y superficies ───────────────────────────────────────────────────────── */
+    --color-text: #1b1f1d; /* texto principal; 16,7:1 sobre blanco */
+    --color-muted: #4a5551; /* texto secundario; 7,8:1 sobre blanco y 7,1:1 sobre superficie */
+    --color-bg: #ffffff; /* fondo de la página y de los controles */
+    --color-surface: #f2f5f3; /* fondo de tarjetas y barras de filtros */
+    --color-border: #c9d3ce; /* líneas decorativas: separadores, tarjetas, filas */
+    --color-border-control: #7d8c86; /* borde de campos y casillas; 3,5:1 sobre blanco (WCAG 1.4.11) */
+
+    /* ── Estados ───────────────────────────────────────────────────────────────────── */
+    --color-danger: #a61b1b; /* error y acciones destructivas; 7,5:1 sobre blanco */
+    --color-danger-bg: #fdecec; /* fondo de un aviso de error; texto peligro a 6,6:1 */
+    --color-warning: #7a4b00; /* borde y texto de aviso; 7,4:1 sobre blanco */
+    --color-warning-bg: #fff4e5; /* fondo de un aviso; texto de aviso a 6,8:1 */
+    --color-warning-text: #5c3800; /* texto sobre el fondo de aviso; 9,6:1 */
+    --color-success: #1e6b3a; /* confirmación; 6,5:1 sobre blanco */
+    --color-success-bg: #e8f5ec; /* fondo de una confirmación; texto de éxito a 5,8:1 */
+    --color-info: #1d4f7a; /* información; 8,6:1 sobre blanco */
+    --color-info-bg: #e7f0f8; /* fondo de una información; texto a 7,4:1 */
+
+    /* ── Sobre la marca (barra principal) ──────────────────────────────────────────── */
+    --color-on-primary-border: rgb(255 255 255 / 70%); /* borde de los botones sobre la barra */
+    --color-on-primary-border-strong: rgb(255 255 255 / 85%); /* borde destacado sobre la barra */
+    --color-on-primary-soft: rgb(255 255 255 / 50%); /* borde tenue sobre la barra */
+
+    /* ── Velo ──────────────────────────────────────────────────────────────────────── */
+    --color-backdrop: rgb(0 0 0 / 40%); /* fondo detrás de una ficha o un diálogo */
+
+    /* ── Tipografía ────────────────────────────────────────────────────────────────── */
+    --fs-xs: 0.75rem; /* notas pequeñas y contadores */
+    --fs-sm: 0.875rem; /* texto secundario */
+    --fs-md: 1rem; /* texto normal */
+    --fs-lg: 1.2rem; /* títulos de sección */
+    --fs-xl: 1.4rem; /* título de la página */
+    --fw-regular: 400; /* texto normal */
+    --fw-semibold: 600; /* botones, etiquetas, nombres y títulos */
+    --fw-bold: 700; /* marca y números destacados */
+    --lh-tight: 1.15; /* etiquetas en píldora y títulos de una línea */
+    --lh-body: 1.5; /* texto corrido */
+
+    /* ── Espaciado ─────────────────────────────────────────────────────────────────── */
+    --sp-0: 2px;
+    --sp-1: 4px;
+    --sp-2: 8px;
+    --sp-3: 12px;
+    --sp-4: 16px;
+    --sp-5: 20px;
+    --sp-6: 24px;
+    --sp-7: 32px;
+    --sp-8: 48px;
+
+    /* ── Radios ────────────────────────────────────────────────────────────────────── */
+    --radius-sm: 4px; /* casillas */
+    --radius: 10px; /* botones, campos, tarjetas, fichas y menús */
+    --radius-pill: 999px; /* etiquetas, chips y contadores */
+    --radius-round: 50%; /* círculos (muestras de color, indicadores) */
+
+    /* ── Líneas ────────────────────────────────────────────────────────────────────── */
+    --line: 1px; /* bordes y separadores */
+    --line-strong: 2px; /* casillas y elemento destacado (p. ej. el día de hoy) */
+    --line-focus: 3px; /* anillo de foco */
+    --focus-offset: 2px; /* separación del anillo de foco */
+
+    /* ── Elevación ─────────────────────────────────────────────────────────────────── */
+    --shadow-raised: 0 6px 20px rgb(0 0 0 / 15%); /* menús, fichas y avisos flotantes */
+    --shadow-mark: inset 4px 0 0 var(--color-primary); /* marca lateral de un elemento activo */
+    --shadow-ring: inset 0 0 0 3px var(--color-bg); /* anillo interior de una muestra elegida */
+
+    /* ── Estado ────────────────────────────────────────────────────────────────────── */
+    --opacity-disabled: 0.6; /* control desactivado */
+
+    /* ── Capas (de abajo arriba) ───────────────────────────────────────────────────── */
+    --z-below: -1; /* fondo dibujado detrás de su elemento */
+    --z-sticky: 8; /* cabeceras fijas de la página */
+    --z-bar: 10; /* barras fijas superior e inferior */
+    --z-menu: 20; /* menús desplegables */
+    --z-toast: 30; /* avisos flotantes */
+    --z-sheet: 40; /* fichas y diálogos con velo */
+
+    /* ── Tamaños ───────────────────────────────────────────────────────────────────── */
+    --tap: 48px; /* objetivo táctil mínimo */
+    --icon: 24px; /* icono normal */
+    --icon-sm: 20px; /* icono pequeño */
+    --check: 22px; /* casilla */
+    --badge-dot: 18px; /* contador sobre un icono */
+    --page-max: 720px; /* ancho máximo del contenido */
+  }
+}

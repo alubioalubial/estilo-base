@@ -1,0 +1,27 @@
+{
+  "$comment": "Parejas de fichas que deben contrastar (WCAG 2.1): 4,5 en texto y 3 en bordes de control, foco e indicadores. tests/tokens.test.ts las comprueba.",
+  "pairs": [
+    { "fg": "--color-text", "bg": "--color-bg", "min": 4.5, "label": "texto" },
+    { "fg": "--color-text", "bg": "--color-surface", "min": 4.5, "label": "texto sobre superficie" },
+    { "fg": "--color-muted", "bg": "--color-bg", "min": 4.5, "label": "texto atenuado" },
+    { "fg": "--color-muted", "bg": "--color-surface", "min": 4.5, "label": "texto atenuado sobre superficie" },
+    { "fg": "--color-primary", "bg": "--color-bg", "min": 4.5, "label": "marca sobre fondo" },
+    { "fg": "--color-primary", "bg": "--color-surface", "min": 4.5, "label": "marca sobre superficie" },
+    { "fg": "--color-primary-contrast", "bg": "--color-primary", "min": 4.5, "label": "texto sobre la marca" },
+    { "fg": "--color-danger", "bg": "--color-bg", "min": 4.5, "label": "peligro" },
+    { "fg": "--color-danger", "bg": "--color-danger-bg", "min": 4.5, "label": "peligro sobre su fondo" },
+    { "fg": "--color-warning", "bg": "--color-bg", "min": 4.5, "label": "aviso" },
+    { "fg": "--color-warning", "bg": "--color-warning-bg", "min": 4.5, "label": "aviso sobre su fondo" },
+    { "fg": "--color-warning-text", "bg": "--color-warning-bg", "min": 4.5, "label": "texto de aviso" },
+    { "fg": "--color-success", "bg": "--color-bg", "min": 4.5, "label": "éxito" },
+    { "fg": "--color-success", "bg": "--color-success-bg", "min": 4.5, "label": "éxito sobre su fondo" },
+    { "fg": "--color-info", "bg": "--color-bg", "min": 4.5, "label": "información" },
+    { "fg": "--color-info", "bg": "--color-info-bg", "min": 4.5, "label": "información sobre su fondo" },
+    { "fg": "--color-text", "bg": "--color-warning-bg", "min": 4.5, "label": "texto sobre fondo de aviso" },
+    { "fg": "--color-text", "bg": "--color-danger-bg", "min": 4.5, "label": "texto sobre fondo de peligro" },
+    { "fg": "--color-focus", "bg": "--color-bg", "min": 3, "label": "foco sobre fondo" },
+    { "fg": "--color-focus", "bg": "--color-surface", "min": 3, "label": "foco sobre superficie" },
+    { "fg": "--color-border-control", "bg": "--color-bg", "min": 3, "label": "borde de control" },
+    { "fg": "--color-on-primary-border", "bg": "--color-primary", "min": 3, "label": "borde sobre la marca" }
+  ]
+}

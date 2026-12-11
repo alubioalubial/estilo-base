@@ -1,0 +1,6 @@
+/* La marca de una app real de ejemplo (verde y letra del sistema), para comparar con su aspecto actual. */
+:root {
+  --color-primary: #2f6f4f;
+  --color-primary-contrast: #ffffff;
+  --font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}

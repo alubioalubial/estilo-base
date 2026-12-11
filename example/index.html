@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>estilo-base · capa 1</title>
+    <link rel="stylesheet" href="../tokens.css" />
+    <link rel="stylesheet" href="../base.css" />
+    <link rel="stylesheet" href="./brand.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <strong>Ejemplo</strong>
+      <button type="button" class="btn btn--on-primary btn--compact">Ajustes</button>
+    </header>
+    <main class="page">
+      <div class="page-head">
+        <div class="row-between">
+          <h1 class="page-title">Catálogo de la capa 1</h1>
+          <button type="button" class="btn">Nuevo</button>
+        </div>
+        <div class="filter-bar" role="search" aria-label="Filtros">
+          <input type="search" aria-label="Buscar" placeholder="Buscar" />
+          <label class="check-row"><input type="checkbox" checked /> <span>Solo los disponibles</span></label>
+          <div class="tabs" role="tablist" aria-label="Vista">
+            <button type="button" role="tab" class="tabs__tab" aria-selected="true">Todos</button>
+            <button type="button" role="tab" class="tabs__tab" aria-selected="false">Favoritos</button>
+            <button type="button" role="tab" class="tabs__tab" aria-selected="false">Recientes</button>
+          </div>
+        </div>
+      </div>
+
+      <section class="card" aria-labelledby="botones">
+        <h2 id="botones">Botones</h2>
+        <div class="row">
+          <button type="button" class="btn">Normal</button>
+          <button type="button" class="btn btn--danger">Peligro</button>
+          <button type="button" class="btn btn--compact">Compacto</button>
+          <button type="button" class="btn" aria-pressed="true">Pulsado</button>
+          <button type="button" class="btn" disabled>Desactivado</button>
+          <button type="button" class="btn btn--icon" aria-label="Cerrar" title="Cerrar">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="2" fill="none" /></svg>
+          </button>
+          <button type="button" class="link-button">Botón de enlace</button>
+          <a href="#botones">Enlace</a>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="campos">
+        <h2 id="campos">Campos</h2>
+        <div class="field">
+          <label for="f1">Nombre</label>
+          <input id="f1" aria-describedby="f1-help" value="Ana" />
+          <p id="f1-help" class="field__help">Como lo verán los demás.</p>
+        </div>
+        <div class="field">
+          <label for="f2">Correo</label>
+          <input id="f2" aria-invalid="true" aria-describedby="f2-error" />
+          <p id="f2-error" class="field__error">Escribe un correo.</p>
+        </div>
+        <div class="field">
+          <label for="f3">Unidad</label>
+          <select id="f3"><option>Unidades</option><option>Kilos</option></select>
+        </div>
+        <div class="field">
+          <label for="f4">Notas</label>
+          <textarea id="f4" rows="2"></textarea>
+        </div>
+        <label class="check-row"><input type="checkbox" /> <span>Casilla</span></label>
+        <label class="check-row switch"><input type="checkbox" role="switch" checked aria-checked="true" /> <span>Interruptor</span></label>
+        <div class="sheet__actions form-actions--inline">
+          <span class="sheet__actions-end">
+            <button type="button" class="btn">Cancelar</button>
+            <button type="button" class="btn">Guardar</button>
+          </span>
+        </div>
+      </section>
+
+      <h2>Lista con etiquetas</h2>
+      <ul class="list">
+        <li><span>Elemento</span> <span class="badge">Normal</span></li>
+        <li class="item--highlight"><span>Destacado</span> <span class="badge badge--success">Hecho</span></li>
+        <li><span>Pendiente</span> <span class="badge badge--warning">Pronto</span></li>
+        <li><span>Vencido</span> <span class="badge badge--danger">Caducado</span></li>
+        <li><span>Propio</span> <span class="badge badge--brand">Marca</span></li>
+      </ul>
+
+      <h2>Chips y control segmentado</h2>
+      <ul class="chips">
+        <li><button type="button" class="chip" aria-pressed="true">Activo</button></li>
+        <li><button type="button" class="chip" aria-pressed="false">Inactivo</button></li>
+      </ul>
+      <div class="segmented" role="group" aria-label="Origen">
+        <button type="button" aria-pressed="true">Mías</button>
+        <button type="button" aria-pressed="false">Compartidas</button>
+      </div>
+
+      <h2>Avisos</h2>
+      <div class="notice" role="status"><div>Aviso: revisa los datos.</div><div class="notice__actions"><button type="button" class="btn">Cerrar</button></div></div>
+      <div class="notice notice--danger" role="alert"><div>No se pudo guardar.</div><div class="notice__actions"><button type="button" class="btn btn--danger">Reintentar</button></div></div>
+      <div class="notice notice--info" role="status"><div>Hay una versión nueva.</div></div>
+
+      <div class="empty">
+        <p class="empty__title">No hay nada todavía</p>
+        <p>Añade el primero con «Nuevo».</p>
+      </div>
+
+      <p class="muted">Texto atenuado.</p>
+      <p class="error">Texto de error.</p>
+    </main>
+
+    <div class="toast" role="status"><span>Elemento borrado</span><button type="button" class="btn btn--compact">Deshacer</button></div>
+  </body>
+</html>

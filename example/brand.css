@@ -1,0 +1,6 @@
+/* Otra marca: solo cambian las fichas de marca. Ningún estilo propio más. */
+:root {
+  --color-primary: #6a3d9a; /* violeta; 7,6:1 sobre blanco */
+  --color-primary-contrast: #ffffff;
+  --font-family: Georgia, 'Times New Roman', serif;
+}
