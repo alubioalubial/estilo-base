@@ -473,11 +473,9 @@
   /* ── Avisos ──────────────────────────────────────────────────────────────────────── */
   .notice {
     display: flex;
-    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
-    gap: var(--sp-2) var(--sp-4);
-    margin: 0 0 var(--sp-3);
+    gap: var(--sp-4);
     padding: var(--sp-2) var(--sp-3);
     border: var(--line) solid var(--color-warning);
     border-radius: var(--radius);
